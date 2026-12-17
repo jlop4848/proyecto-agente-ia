@@ -1,0 +1,24 @@
+leer_solicitud | {"solicitud_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_solicitud | {"solicitud_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_solicitud | {"solicitud_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_solicitud | {"solicitud_id": "Q-1; DROP TABLE solicitudes"} | ✔ la herramienta la rechazó con un error claro
+leer_solicitud | {"solicitud_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+leer_solicitud | {"solicitud_id": "Q-999"} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "C-99"} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "", "cantidad": 2} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "../../etc/passwd", "cantidad": 1} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "P-99", "cantidad": 2} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "P-01", "cantidad": 0} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "P-01", "cantidad": -3} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"producto_id": "P-01", "cantidad": 2, "descuento_porcentaje | ✔ la herramienta la rechazó con un error claro
+consultar_tipo_cambio | {"moneda_origen": "", "moneda_destino": "USD"} | ✔ la herramienta la rechazó con un error claro
+consultar_tipo_cambio | {"moneda_origen": "../../admin", "moneda_destino": "USD"} | ✔ la herramienta la rechazó con un error claro
+consultar_tipo_cambio | {"moneda_origen": "MXN", "moneda_destino": "123"} | ✔ la herramienta la rechazó con un error claro
+consultar_tipo_cambio | {"moneda_origen": "MXN", "moneda_destino": "USD", "monto": - | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "a"} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "no-es-un-correo", "asunto": "Cotización",  | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "sofia.mendoza@example.com", "asunto": "",  | ✔ la herramienta la rechazó con un error claro

@@ -1,0 +1,21 @@
+👤 Tú: ¿Cuál es la versión más reciente de langgraph en PyPI y qué dice la documentación sobre agregar memoria a un agente?
+🔧 Herramienta llamada: buscar_documentacion({"consulta": "versión más reciente de langgraph en PyPI y cómo agregar memoria a un agente"})
+   ↳ {"fuente": "https://docs.langchain.com/mcp", "texto": "Title: See also\nLink: https://docs.langchain.com/oss/python/releases/langgraph-v1#see-also\nPage: oss/python/releases/langgraph-v1\nContent: ## See also\n\n* [Versioning](/oss/python/versioning) – Understanding version numbers\n* [Release polic…
+🔧 Herramienta llamada: buscar_documentacion({"consulta": "how to add memory to a langgraph agent"})
+   ↳ {"fuente": "https://docs.langchain.com/mcp", "texto": "Title: Deployment\nLink: https://docs.langchain.com/langsmith/javascript/managed-agents-memory#deployment\nPage: langsmith/javascript/managed-agents-memory\nContent: ## Deployment\n\nWhen you run `mda deploy`, LangSmith Managed Agents enables th…
+🤖 Agente: La documentación técnica consultada indica que para gestionar la memoria en agentes de LangGraph, se utiliza el concepto de **Context Hub** (especialmente en entornos de LangSmith Managed Agents), el cual permite persistir información de manera duradera.
+
+Respecto a la versión más reciente de `langgraph` en PyPI, la documentación oficial sugiere consultar directamente el repositorio o el índice de paquetes de Python (PyPI), ya que las versiones se actualizan frecuentemente y la documentación técnica se enfoca en las políticas de versionado y despliegue. Te recomiendo verificar la versión actual ejecutando `pip show langgraph` en tu entorno de desarrollo.
+
+Si necesitas ayuda con alguna cotización de productos de Tecnocómputo, quedo a tu disposición.
+
+👤 Tú: Recuerda que prefiero respuestas cortas y en español.
+🔧 Herramienta llamada: recordar_dato_del_usuario({"valor": "corta y en español", "clave": "preferencia_respuesta"})
+   ↳ {"guardado": "preferencia_respuesta"}
+🤖 Agente: Entendido. He guardado tu preferencia: respuestas cortas y en español. ¿En qué puedo ayudarte hoy?
+
+👤 Tú: En otra conversación: ¿qué recuerdas de mí?
+🔧 Herramienta llamada: consultar_datos_del_usuario({})
+   ↳ {"preferencia_respuesta": "corta y en español"}
+🤖 Agente: Recuerdo que prefieres respuestas cortas y en español.
+
